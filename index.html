@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programming School</title>
+<meta name="claude:search" content="A phone-friendly version of a self-paced programming course: Python, data science, statistics, SQL, software engineering and web development, taught with baseball pitch data. Read each lesson, run its code in the browser with real Python, write exercise answers and check them, with progress saved as you go. Like an interactive textbook or a notebook app such as Jupyter, laid out for a phone.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23b8f5d0%22/%3E%3Cpath d=%22M9 11l6 5-6 5M17 22h7%22 stroke=%22%230b0b0c%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github.min.css" media="(prefers-color-scheme: light)" id="hl-light">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css" media="(prefers-color-scheme: dark)" id="hl-dark">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.21/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar" id="bar">
+  <a class="back" id="back" href="#home" hidden aria-label="Back">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <a class="brand" id="brand" href="#home">Programming School</a>
+  <span class="kernel" id="kernel" hidden></span>
+  <button class="icon" id="menu-button" type="button" hidden aria-haspopup="true" aria-expanded="false" aria-label="Notebook menu">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="5" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="19" r="2" fill="currentColor"/></svg>
+  </button>
+  <div class="menu" id="menu" hidden>
+    <button type="button" id="run-all">Run every cell</button>
+    <button type="button" id="restart">Restart Python</button>
+    <button type="button" id="top">Back to top</button>
+  </div>
+</header>
+<main id="main">
+  <section class="loading" id="first-load">
+    <h1>Programming School</h1>
+    <p>Loading the course…</p>
+  </section>
+</main>
+<div class="dialog" id="dialog" hidden>
+  <div class="dialog-box" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-text"></p>
+    <div class="dialog-buttons">
+      <button type="button" class="quiet" id="dialog-cancel">Cancel</button>
+      <button type="button" class="primary" id="dialog-ok">OK</button>
+    </div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/15.0.12/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.21/katex.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

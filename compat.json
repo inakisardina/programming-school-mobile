@@ -1,0 +1,613 @@
+{
+ "00_getting_started/01_how_python_and_notebooks_work": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "00_getting_started/02_files_folders_and_the_terminal": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "00_getting_started/03_how_computers_store_data": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "00_getting_started/04_getting_unstuck": {
+  "ok": 19,
+  "total": 19,
+  "cells": {},
+  "odd": []
+ },
+ "01_python_fundamentals/01_variables_and_types": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "01_python_fundamentals/02_control_flow": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "01_python_fundamentals/03_functions": {
+  "ok": 23,
+  "total": 23,
+  "cells": {},
+  "odd": []
+ },
+ "01_python_fundamentals/04_data_structures": {
+  "ok": 26,
+  "total": 26,
+  "cells": {},
+  "odd": []
+ },
+ "01_python_fundamentals/05_strings_and_files": {
+  "ok": 19,
+  "total": 19,
+  "cells": {},
+  "odd": []
+ },
+ "01_python_fundamentals/06_classes_and_oop": {
+  "ok": 19,
+  "total": 19,
+  "cells": {},
+  "odd": []
+ },
+ "01_python_fundamentals/07_errors_debugging_testing": {
+  "ok": 20,
+  "total": 20,
+  "cells": {},
+  "odd": []
+ },
+ "01_python_fundamentals/08_algorithms_and_problem_solving": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "02_data_science/01_numpy": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "02_data_science/02_pandas_basics": {
+  "ok": 31,
+  "total": 31,
+  "cells": {},
+  "odd": []
+ },
+ "02_data_science/03_pandas_wrangling": {
+  "ok": 29,
+  "total": 29,
+  "cells": {},
+  "odd": []
+ },
+ "02_data_science/04_data_visualization": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "02_data_science/05_sql_with_python": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "02_data_science/06_intro_to_machine_learning": {
+  "ok": 27,
+  "total": 27,
+  "cells": {},
+  "odd": []
+ },
+ "03_statistics/01_descriptive_statistics": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "03_statistics/02_probability": {
+  "ok": 28,
+  "total": 28,
+  "cells": {},
+  "odd": []
+ },
+ "03_statistics/03_probability_distributions": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "03_statistics/04_sampling_and_the_clt": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "03_statistics/05_confidence_intervals": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "03_statistics/06_hypothesis_testing": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "03_statistics/07_correlation_and_regression": {
+  "ok": 27,
+  "total": 27,
+  "cells": {},
+  "odd": []
+ },
+ "04_sql_and_databases/01_connecting_and_querying": {
+  "ok": 2,
+  "total": 27,
+  "cells": {
+   "2": "FileNotFoundError: Could not find data/baseballdb_connection.py in this folder or any parent",
+   "4": "NameError: name 'run_query' is not defined",
+   "6": "NameError: name 'run_query' is not defined",
+   "8": "NameError: name 'run_query' is not defined",
+   "10": "NameError: name 'run_query' is not defined",
+   "12": "NameError: name 'run_query' is not defined",
+   "14": "NameError: name 'run_query' is not defined",
+   "16": "NameError: name 'run_query' is not defined",
+   "18": "NameError: name 'run_query' is not defined",
+   "20": "NameError: name 'run_query' is not defined",
+   "21": "NameError: name 'aug' is not defined",
+   "24": "NameError: name 'aug' is not defined",
+   "26": "NameError: name 'PROJECT_ROOT' is not defined",
+   "27": "NameError: name 'run_query' is not defined",
+   "31": "NameError: name 'run_query' is not defined",
+   "32": "NameError: name 'q1' is not defined",
+   "34": "NameError: name 'run_query' is not defined",
+   "35": "NameError: name 'columns_df' is not defined",
+   "37": "NameError: name 'run_query' is not defined",
+   "38": "NameError: name 'q3' is not defined",
+   "41": "NameError: name 'run_query' is not defined",
+   "43": "NameError: name 'run_query' is not defined",
+   "44": "NameError: name 'aug' is not defined",
+   "46": "NameError: name 'tb' is not defined",
+   "47": "NameError: name 'run_query' is not defined"
+  },
+  "odd": []
+ },
+ "04_sql_and_databases/02_aggregating_in_sql": {
+  "ok": 1,
+  "total": 24,
+  "cells": {
+   "1": "FileNotFoundError: Could not find data/baseballdb_connection.py in this folder or any parent",
+   "3": "NameError: name 'run_query' is not defined",
+   "5": "NameError: name 'run_query' is not defined",
+   "6": "NameError: name 'velo_by_year' is not defined",
+   "8": "NameError: name 'run_query' is not defined",
+   "10": "NameError: name 'run_query' is not defined",
+   "12": "NameError: name 'run_query' is not defined",
+   "14": "NameError: name 'run_query' is not defined",
+   "16": "NameError: name 'run_query' is not defined",
+   "18": "NameError: name 'run_query' is not defined",
+   "20": "NameError: name 'run_query' is not defined",
+   "24": "NameError: name 'run_query' is not defined",
+   "25": "NameError: name 'aug' is not defined",
+   "27": "NameError: name 'run_query' is not defined",
+   "28": "NameError: name 'aug' is not defined",
+   "30": "NameError: name 'run_query' is not defined",
+   "31": "NameError: name 'aug' is not defined",
+   "33": "NameError: name 'run_query' is not defined",
+   "34": "NameError: name 'run_query' is not defined",
+   "36": "NameError: name 'run_query' is not defined",
+   "37": "NameError: name 'q5' is not defined",
+   "39": "NameError: name 'run_query' is not defined",
+   "40": "NameError: name 'q6' is not defined"
+  },
+  "odd": []
+ },
+ "04_sql_and_databases/03_ctes_joins_and_window_functions": {
+  "ok": 1,
+  "total": 22,
+  "cells": {
+   "1": "FileNotFoundError: Could not find data/baseballdb_connection.py in this folder or any parent",
+   "3": "NameError: name 'run_query' is not defined",
+   "5": "NameError: name 'run_query' is not defined",
+   "7": "NameError: name 'run_query' is not defined",
+   "9": "NameError: name 'run_query' is not defined",
+   "11": "NameError: name 'run_query' is not defined",
+   "13": "NameError: name 'run_query' is not defined",
+   "15": "NameError: name 'run_query' is not defined",
+   "17": "NameError: name 'run_query' is not defined",
+   "21": "NameError: name 'run_query' is not defined",
+   "22": "NameError: name 'aug' is not defined",
+   "24": "NameError: name 'run_query' is not defined",
+   "25": "NameError: name 'aug' is not defined",
+   "27": "NameError: name 'run_query' is not defined",
+   "28": "NameError: name 'aug' is not defined",
+   "30": "NameError: name 'run_query' is not defined",
+   "31": "NameError: name 'run_query' is not defined",
+   "33": "NameError: name 'run_query' is not defined",
+   "34": "NameError: name 'run_query' is not defined",
+   "36": "NameError: name 'run_query' is not defined",
+   "37": "NameError: name 'aug' is not defined"
+  },
+  "odd": []
+ },
+ "04_sql_and_databases/04_projects_from_query_to_insight": {
+  "ok": 2,
+  "total": 17,
+  "cells": {
+   "1": "FileNotFoundError: Could not find data/baseballdb_connection.py in this folder or any parent",
+   "5": "NameError: name 'run_query' is not defined",
+   "9": "NameError: name 'run_query' is not defined",
+   "10": "NameError: name 'pitcher_seasons' is not defined",
+   "12": "NameError: name 'pitcher_seasons' is not defined",
+   "13": "NameError: name 'pitcher_seasons' is not defined",
+   "15": "NameError: name 'season_ci' is not defined",
+   "16": "NameError: name 'season_ci' is not defined",
+   "18": "NameError: name 'run_query' is not defined",
+   "19": "NameError: name 'tto_long' is not defined",
+   "21": "NameError: name 'tto_long' is not defined",
+   "22": "NameError: name 'tto_long' is not defined",
+   "24": "NameError: name 'run_query' is not defined",
+   "25": "NameError: name 'skill' is not defined",
+   "27": "NameError: name 'run_query' is not defined"
+  },
+  "odd": []
+ },
+ "05_job_ready_skills/01_multiple_regression": {
+  "ok": 27,
+  "total": 27,
+  "cells": {},
+  "odd": []
+ },
+ "05_job_ready_skills/02_logistic_regression": {
+  "ok": 26,
+  "total": 26,
+  "cells": {},
+  "odd": []
+ },
+ "05_job_ready_skills/03_experiments_power_and_multiple_testing": {
+  "ok": 28,
+  "total": 28,
+  "cells": {},
+  "odd": []
+ },
+ "05_job_ready_skills/04_messy_data": {
+  "ok": 33,
+  "total": 33,
+  "cells": {},
+  "odd": []
+ },
+ "05_job_ready_skills/05_git_and_project_structure": {
+  "ok": 2,
+  "total": 31,
+  "cells": {
+   "1": "computer",
+   "3": "computer",
+   "5": "computer",
+   "7": "computer",
+   "8": "computer",
+   "10": "computer",
+   "11": "computer",
+   "13": "computer",
+   "14": "computer",
+   "16": "computer",
+   "18": "computer",
+   "20": "computer",
+   "22": "computer",
+   "25": "computer",
+   "27": "PackageNotFoundError: No package metadata was found for matplotlib",
+   "32": "computer",
+   "33": "AssertionError: ex1 isn't a git repository yet",
+   "35": "computer",
+   "36": "computer",
+   "38": "computer",
+   "39": "NameError: name 'ex3' is not defined",
+   "41": "computer",
+   "42": "NameError: name 'ex4' is not defined",
+   "44": "computer",
+   "45": "NameError: name 'ex5' is not defined",
+   "47": "computer",
+   "48": "NameError: name 'requirements_text' is not defined",
+   "50": "computer",
+   "51": "NameError: name 'ex7' is not defined"
+  },
+  "odd": []
+ },
+ "05_job_ready_skills/06_machine_learning_workflow": {
+  "ok": 31,
+  "total": 31,
+  "cells": {},
+  "odd": []
+ },
+ "05_job_ready_skills/07_capstone_projects": {
+  "ok": 7,
+  "total": 10,
+  "cells": {
+   "14": "FileNotFoundError: Could not find data/baseballdb_connection.py in this folder or any parent",
+   "16": "NameError: name 'run_query' is not defined",
+   "17": "NameError: name 'pitcher_seasons' is not defined"
+  },
+  "odd": []
+ },
+ "06_software_engineering/01_from_notebook_to_module": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "06_software_engineering/02_testing_with_pytest": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "06_software_engineering/03_readable_code": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "06_software_engineering/04_logging_errors_and_validation": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "06_software_engineering/05_command_line_tools_and_configuration": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "06_software_engineering/06_performance": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "06_software_engineering/07_bigger_data_duckdb_and_polars": {
+  "ok": 19,
+  "total": 26,
+  "cells": {
+   "17": "AttributeError: type object 'builtins.PyLazyFrame' has no attribute 'new_from_parquet'",
+   "19": "NameError: name 'lazy_query' is not defined",
+   "21": "AttributeError: type object 'builtins.PyLazyFrame' has no attribute 'new_from_parquet'",
+   "38": "PanicException: capacity overflow",
+   "40": "AttributeError: type object 'builtins.PyLazyFrame' has no attribute 'new_from_parquet'",
+   "41": "NameError: name 'slider_query' is not defined",
+   "44": "PanicException: capacity overflow"
+  },
+  "odd": []
+ },
+ "06_software_engineering/08_code_review_and_refactoring": {
+  "ok": 14,
+  "total": 14,
+  "cells": {},
+  "odd": []
+ },
+ "07_web_development/01_how_the_web_works": {
+  "ok": 10,
+  "total": 21,
+  "cells": {
+   "1": "ModuleNotFoundError: No module named 'uvicorn'",
+   "3": "NameError: name 'start_practice_api' is not defined",
+   "9": "NameError: name 'base_url' is not defined",
+   "11": "NameError: name 'api_host' is not defined",
+   "13": "NameError: name 'body' is not defined",
+   "20": "NameError: name 'base_url' is not defined",
+   "21": "NameError: name 'search_url' is not defined",
+   "29": "NameError: name 'api_host' is not defined",
+   "30": "NameError: name 'status' is not defined",
+   "32": "NameError: name 'api_host' is not defined",
+   "33": "NameError: name 'no_token_status' is not defined"
+  },
+  "odd": []
+ },
+ "07_web_development/02_calling_apis": {
+  "ok": 2,
+  "total": 23,
+  "cells": {
+   "1": "ModuleNotFoundError: No module named 'uvicorn'",
+   "3": "NameError: name 'base_url' is not defined",
+   "5": "NameError: name 'base_url' is not defined",
+   "7": "NameError: name 'PRACTICE_TOKEN' is not defined",
+   "9": "NameError: name 'session' is not defined",
+   "11": "NameError: name 'session' is not defined",
+   "13": "NameError: name 'base_url' is not defined",
+   "15": "NameError: name 'session' is not defined",
+   "17": "NameError: name 'session' is not defined",
+   "20": "NameError: name 'base_url' is not defined",
+   "21": "NameError: name 'base_url' is not defined",
+   "23": "NameError: name 'base_url' is not defined",
+   "24": "NameError: name 'base_url' is not defined",
+   "26": "NameError: name 'PRACTICE_TOKEN' is not defined",
+   "27": "NameError: name 'api' is not defined",
+   "30": "NameError: name 'base_url' is not defined",
+   "32": "NameError: name 'base_url' is not defined",
+   "33": "NameError: name 'pitch_table' is not defined",
+   "35": "NameError: name 'base_url' is not defined",
+   "36": "NameError: name 'created_status' is not defined",
+   "39": "NameError: name 'base_url' is not defined"
+  },
+  "odd": []
+ },
+ "07_web_development/03_building_an_api_with_fastapi": {
+  "ok": 1,
+  "total": 21,
+  "cells": {
+   "2": "ModuleNotFoundError: No module named 'uvicorn'",
+   "4": "NameError: name 'FastAPI' is not defined",
+   "6": "NameError: name 'lesson_url' is not defined",
+   "8": "NameError: name 'TestClient' is not defined",
+   "10": "NameError: name 'FastAPI' is not defined",
+   "12": "NameError: name 'BaseModel' is not defined",
+   "14": "NameError: name 'app' is not defined",
+   "16": "NameError: name 'stop_server' is not defined",
+   "20": "NameError: name 'FastAPI' is not defined",
+   "21": "NameError: name 'TestClient' is not defined",
+   "23": "NameError: name 'FastAPI' is not defined",
+   "24": "NameError: name 'TestClient' is not defined",
+   "26": "NameError: name 'FastAPI' is not defined",
+   "27": "NameError: name 'TestClient' is not defined",
+   "29": "NameError: name 'FastAPI' is not defined",
+   "30": "NameError: name 'TestClient' is not defined",
+   "32": "NameError: name 'FastAPI' is not defined",
+   "33": "NameError: name 'TestClient' is not defined",
+   "35": "NameError: name 'FastAPI' is not defined",
+   "36": "NameError: name 'TestClient' is not defined"
+  },
+  "odd": []
+ },
+ "07_web_development/04_structuring_a_real_api": {
+  "ok": 11,
+  "total": 23,
+  "cells": {
+   "2": "ModuleNotFoundError: No module named 'uvicorn'",
+   "9": "RuntimeError: can't start new thread",
+   "11": "RuntimeError: can't start new thread",
+   "13": "RuntimeError: can't start new thread",
+   "17": "NameError: name 'pytest' is not defined",
+   "19": "computer",
+   "27": "RuntimeError: can't start new thread",
+   "30": "RuntimeError: can't start new thread",
+   "33": "RuntimeError: can't start new thread",
+   "35": "RuntimeError: can't start new thread",
+   "36": "RuntimeError: can't start new thread",
+   "39": "RuntimeError: can't start new thread"
+  },
+  "odd": []
+ },
+ "07_web_development/05_data_apps_with_streamlit": {
+  "ok": 1,
+  "total": 21,
+  "cells": {
+   "2": "ModuleNotFoundError: No module named 'uvicorn'",
+   "3": "ModuleNotFoundError: No module named 'streamlit'",
+   "5": "NameError: name 'apps' is not defined",
+   "7": "NameError: name 'apps' is not defined",
+   "9": "NameError: name 'apps' is not defined",
+   "11": "NameError: name 'apps' is not defined",
+   "15": "NameError: name 'apps' is not defined",
+   "16": "NameError: name 'run_app' is not defined",
+   "18": "NameError: name 'apps' is not defined",
+   "19": "NameError: name 'run_app' is not defined",
+   "21": "NameError: name 'apps' is not defined",
+   "22": "NameError: name 'run_app' is not defined",
+   "24": "NameError: name 'apps' is not defined",
+   "25": "NameError: name 'apps' is not defined",
+   "27": "NameError: name 'apps' is not defined",
+   "28": "NameError: name 'run_app' is not defined",
+   "30": "NameError: name 'apps' is not defined",
+   "31": "NameError: name 'run_app' is not defined",
+   "33": "NameError: name 'apps' is not defined",
+   "34": "NameError: name 'run_app' is not defined"
+  },
+  "odd": []
+ },
+ "07_web_development/06_javascript_fundamentals": {
+  "ok": 8,
+  "total": 28,
+  "cells": {
+   "1": "ModuleNotFoundError: No module named 'uvicorn'",
+   "2": "RuntimeError: Node.js isn't installed (or isn't on PATH). Install it from https://nodejs.org, then restart VS Code.",
+   "4": "NameError: name 'run_js' is not defined",
+   "6": "NameError: name 'run_js' is not defined",
+   "8": "NameError: name 'run_js' is not defined",
+   "10": "NameError: name 'run_js' is not defined",
+   "12": "NameError: name 'run_js' is not defined",
+   "14": "NameError: name 'run_js' is not defined",
+   "16": "NameError: name 'run_js' is not defined",
+   "18": "NameError: name 'run_js' is not defined",
+   "20": "NameError: name 'run_js' is not defined",
+   "22": "NameError: name 'run_node' is not defined",
+   "27": "NameError: name 'js_eval' is not defined",
+   "30": "NameError: name 'js_eval' is not defined",
+   "33": "NameError: name 'js_eval' is not defined",
+   "36": "NameError: name 'js_eval' is not defined",
+   "39": "NameError: name 'js_eval' is not defined",
+   "42": "NameError: name 'js_eval' is not defined",
+   "45": "NameError: name 'js_eval' is not defined",
+   "48": "NameError: name 'js_eval' is not defined"
+  },
+  "odd": []
+ },
+ "07_web_development/07_nodejs": {
+  "ok": 4,
+  "total": 23,
+  "cells": {
+   "1": "ModuleNotFoundError: No module named 'uvicorn'",
+   "2": "RuntimeError: Node.js isn't installed (or isn't on PATH). Install it from https://nodejs.org, then restart VS Code.",
+   "4": "NameError: name 'run_node' is not defined",
+   "6": "computer",
+   "8": "NameError: name 'run_node' is not defined",
+   "10": "NameError: name 'run_node' is not defined",
+   "12": "NameError: name 'run_node' is not defined",
+   "14": "NameError: name 'run_node' is not defined",
+   "16": "computer",
+   "20": "NameError: name 'run_node' is not defined",
+   "21": "NameError: name 'run_node' is not defined",
+   "24": "NameError: name 'js_eval' is not defined",
+   "27": "NameError: name 'js_eval' is not defined",
+   "30": "NameError: name 'base_url' is not defined",
+   "32": "NameError: name 'run_node' is not defined",
+   "33": "NameError: name 'node_tests_catch_bugs' is not defined",
+   "36": "computer",
+   "38": "computer",
+   "39": "computer"
+  },
+  "odd": []
+ },
+ "07_web_development/08_javascript_in_the_browser": {
+  "ok": 7,
+  "total": 22,
+  "cells": {
+   "1": "ModuleNotFoundError: No module named 'uvicorn'",
+   "2": "RuntimeError: Node.js isn't installed (or isn't on PATH). Install it from https://nodejs.org, then restart VS Code.",
+   "4": "NameError: name 'outline' is not defined",
+   "8": "NameError: name 'run_js' is not defined",
+   "10": "NameError: name 'start_server' is not defined",
+   "12": "NameError: name 'run_js' is not defined",
+   "18": "NameError: name 'outline' is not defined",
+   "19": "NameError: name 'page_elements' is not defined",
+   "22": "NameError: name 'js_eval' is not defined",
+   "25": "NameError: name 'js_eval' is not defined",
+   "28": "NameError: name 'js_eval' is not defined",
+   "31": "NameError: name 'js_eval' is not defined",
+   "34": "NameError: name 'start_practice_api' is not defined",
+   "36": "NameError: name 'start_server' is not defined",
+   "37": "RuntimeError: can't start new thread"
+  },
+  "odd": []
+ },
+ "07_web_development/09_full_stack_project": {
+  "ok": 0,
+  "total": 16,
+  "cells": {
+   "1": "ModuleNotFoundError: No module named 'uvicorn'",
+   "2": "RuntimeError: Node.js isn't installed (or isn't on PATH). Install it from https://nodejs.org, then restart VS Code.",
+   "6": "NameError: name 'project' is not defined",
+   "7": "NameError: name 'project' is not defined",
+   "9": "NameError: name 'project' is not defined",
+   "10": "NameError: name 'pytest' is not defined",
+   "12": "NameError: name 'FRONTEND' is not defined",
+   "13": "NameError: name 'js_eval' is not defined",
+   "15": "NameError: name 'FRONTEND' is not defined",
+   "16": "NameError: name 'project' is not defined",
+   "18": "NameError: name 'FRONTEND' is not defined",
+   "19": "NameError: name 'run_node' is not defined",
+   "21": "NameError: name 'FRONTEND' is not defined",
+   "22": "NameError: name 'page_elements' is not defined",
+   "24": "NameError: name 'project' is not defined",
+   "25": "NameError: name 'dashboard_url' is not defined"
+  },
+  "odd": []
+ }
+}
