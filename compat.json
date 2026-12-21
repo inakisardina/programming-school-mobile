@@ -754,5 +754,65 @@
   "total": 17,
   "cells": {},
   "odd": []
+ },
+ "10_advanced_sql/01_joins_and_nulls_in_depth": {
+  "ok": 27,
+  "total": 27,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/02_advanced_window_functions": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/03_classic_hard_problems": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/04_recursive_queries": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/05_designing_tables": {
+  "ok": 19,
+  "total": 19,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/06_changing_data_safely": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/07_making_queries_fast": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/08_data_warehouses": {
+  "ok": 19,
+  "total": 19,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/09_pipelines_and_data_quality": {
+  "ok": 23,
+  "total": 23,
+  "cells": {},
+  "odd": []
+ },
+ "10_advanced_sql/10_project_build_a_small_warehouse": {
+  "ok": 17,
+  "total": 17,
+  "cells": {},
+  "odd": []
  }
 }
