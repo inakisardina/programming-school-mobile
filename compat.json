@@ -609,5 +609,65 @@
    "25": "NameError: name 'dashboard_url' is not defined"
   },
   "odd": []
+ },
+ "08_advanced_statistics/01_anova_and_nonparametric_tests": {
+  "ok": 26,
+  "total": 26,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/02_likelihood_and_glms": {
+  "ok": 26,
+  "total": 26,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/03_bayesian_statistics": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/04_hierarchical_models": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/05_causal_inference_foundations": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/06_natural_experiments": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/07_time_series_and_forecasting": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/08_survival_analysis": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/09_pca_and_clustering": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "08_advanced_statistics/10_full_statistical_study": {
+  "ok": 16,
+  "total": 16,
+  "cells": {},
+  "odd": []
  }
 }
