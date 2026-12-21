@@ -814,5 +814,65 @@
   "total": 17,
   "cells": {},
   "odd": []
+ },
+ "11_business_analytics/01_metrics_that_matter": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/02_funnels_and_conversion": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/03_cohorts_and_retention": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/04_customer_value": {
+  "ok": 23,
+  "total": 23,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/05_segmentation": {
+  "ok": 20,
+  "total": 20,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/06_why_did_the_metric_change": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/07_business_forecasting": {
+  "ok": 21,
+  "total": 21,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/08_anomaly_detection": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/09_dashboards_people_use": {
+  "ok": 19,
+  "total": 19,
+  "cells": {},
+  "odd": []
+ },
+ "11_business_analytics/10_project_subscription_business": {
+  "ok": 17,
+  "total": 17,
+  "cells": {},
+  "odd": []
  }
 }
