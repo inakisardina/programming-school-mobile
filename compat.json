@@ -669,5 +669,90 @@
   "total": 16,
   "cells": {},
   "odd": []
+ },
+ "09_machine_learning/01_trees_forests_and_boosting": {
+  "ok": 25,
+  "total": 25,
+  "cells": {},
+  "odd": []
+ },
+ "09_machine_learning/02_feature_engineering": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "09_machine_learning/03_imbalanced_data_and_decisions": {
+  "ok": 23,
+  "total": 23,
+  "cells": {},
+  "odd": []
+ },
+ "09_machine_learning/04_explaining_models": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "09_machine_learning/05_working_with_text": {
+  "ok": 23,
+  "total": 23,
+  "cells": {},
+  "odd": []
+ },
+ "09_machine_learning/06_recommender_systems": {
+  "ok": 22,
+  "total": 22,
+  "cells": {},
+  "odd": []
+ },
+ "09_machine_learning/07_neural_networks_from_scratch": {
+  "ok": 24,
+  "total": 24,
+  "cells": {},
+  "odd": []
+ },
+ "09_machine_learning/08_deep_learning_with_pytorch": {
+  "ok": 2,
+  "total": 24,
+  "cells": {
+   "2": "ModuleNotFoundError: No module named 'torch'",
+   "4": "NameError: name 'torch' is not defined",
+   "6": "NameError: name 'torch' is not defined",
+   "8": "ModuleNotFoundError: No module named 'torch'",
+   "10": "NameError: name 'torch' is not defined",
+   "12": "NameError: name 'nn' is not defined",
+   "13": "NameError: name 'curves' is not defined",
+   "15": "NameError: name 'D' is not defined",
+   "17": "NameError: name 'torch' is not defined",
+   "19": "NameError: name 'torch' is not defined",
+   "21": "NameError: name 'train_set' is not defined",
+   "25": "NameError: name 'torch' is not defined",
+   "26": "NameError: name 'torch' is not defined",
+   "28": "NameError: name 'torch' is not defined",
+   "29": "NameError: name 'slope_found' is not defined",
+   "31": "NameError: name 'torch' is not defined",
+   "32": "NameError: name 'torch' is not defined",
+   "35": "NameError: name 'nn' is not defined",
+   "37": "NameError: name 'train_set' is not defined",
+   "38": "NameError: name 'augmented' is not defined",
+   "40": "NameError: name 'torch' is not defined",
+   "41": "NameError: name 'WideNet' is not defined"
+  },
+  "odd": []
+ },
+ "09_machine_learning/09_deploying_and_monitoring": {
+  "ok": 23,
+  "total": 24,
+  "cells": {
+   "11": "RuntimeError: can't start new thread"
+  },
+  "odd": []
+ },
+ "09_machine_learning/10_project_churn_from_start_to_finish": {
+  "ok": 17,
+  "total": 17,
+  "cells": {},
+  "odd": []
  }
 }
